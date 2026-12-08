@@ -55,15 +55,11 @@ function StatusLine({ text, color, onDone }) {
 }
 
 const STAGES = [
-  { text: "Initializing portfolio environment...", color: "rgba(255,255,255,0.55)" },
-  { text: "Creating the world...",                 color: "#7dd3fc"                },
-  { text: "Making components...",                  color: "#a855f7"                },
-  { text: "Importing animations & canvas...",      color: "#34d399"                },
-  { text: "Loading skills & projects...",          color: "#d4935a"                },
-  { text: "Applying theme & styles...",            color: "#f472b6"                },
-  { text: "Spinning up dev server...",             color: "rgba(255,255,255,0.55)" },
+  { text: "Loading Aayush's portfolio...", color: "rgba(255,255,255,0.55)" },
+  { text: "Please wait...",                color: "#7dd3fc"                },
+  { text: "Sucessfully loaded",            color: "#a855f7"                },
 ];
-const PROGRESS_AT = [12, 28, 44, 60, 74, 86, 96];
+const PROGRESS_AT = [35,70,100];
 
 export default function LoadingIntro({ onDone }) {
   const { isDark } = useTheme();
